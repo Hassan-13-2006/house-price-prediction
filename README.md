@@ -136,6 +136,14 @@ This project is developed for educational purposes.
 
 Predictions are based on the Ames Housing Dataset and should not be treated as real-time property valuations or Bangalore market prices.
 
+## 🌐 Live Application
+
+**Try the application here:**
+
+[🏡 AI House Price Predictor](https://house-price-prediction-metlyk5qsyxdqel6jwbzxy.streamlit.app/)
+
+The application is deployed using Streamlit Community Cloud.
+
 ## 👨‍💻 Author
 
 **Khan Mohd Hassan MOhd Saeed**
