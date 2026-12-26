@@ -128,8 +128,14 @@ python -m streamlit run app.py
 
 ## 📸 Application Screenshots
 
-Add your application screenshots here after capturing them.
+### 1. Application Homepage
+![Application Homepage](screenshots/homepage.png)
 
+### 2. Property Input Interface
+![Property Input Interface](screenshots/property-input.png)
+
+### 3. House Price Prediction Result
+![Prediction Result](screenshots/prediction-result.png)
 ## ⚠️ Disclaimer
 
 This project is developed for educational purposes.
